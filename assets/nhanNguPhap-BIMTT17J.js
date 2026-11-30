@@ -1,0 +1,1 @@
+const s=/(A)(い)(?=\(bỏい\)|(?:\/Aな)?\+(?:く|かっ|がる|げ|さ|すぎ|そう|み(?!たい)|ければ))/g,g=/(A)(な)(?=(?:\/N)?\+(?:げ|さ(?!え)|そう|すぎ|だ(?!け)|じゃ|で|なら|なん|に|か(?!ら)|らしい|というもの))/g,t=e=>`<span class="text-red-500 line-through">${e}</span>`,r=e=>String(e||"").replace(/Aい\+ば(?=\+Aい\+ほど)/g,"Aい+ければ").replace(/_ます_/g,t("ます")).replace(s,(n,a,c)=>a+t(c)).replace(g,(n,a,c)=>a+t(c));export{r as g};
