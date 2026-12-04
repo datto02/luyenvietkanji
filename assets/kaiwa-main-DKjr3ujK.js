@@ -1,0 +1,1 @@
+import{c as r,j as t,r as e}from"./index-Cd3MbNp7.js";import{K as o}from"./KaiwaPage-C8B6mKTd.js";r.createRoot(document.getElementById("root")).render(t.jsx(e.StrictMode,{children:t.jsx(o,{})}));

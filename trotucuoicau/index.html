@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-44K3LXVHKX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-44K3LXVHKX');
+</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trợ từ cuối câu | Phá Đảo Tiếng Nhật</title>
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Trợ từ cuối câu tiếng Nhật (終助詞) chia theo nhóm ý nghĩa: giải thích, cách dùng, ví dụ có furigana.">
+    <meta property="og:title" content="Trợ từ cuối câu tiếng Nhật: chia theo nhóm ý nghĩa">
+    <meta property="og:description" content="Trợ từ cuối câu tiếng Nhật (終助詞) chia theo nhóm ý nghĩa: giải thích, cách dùng, ví dụ có furigana.">
+    <meta property="og:image" content="https://phadaotiengnhat.com/og-image.jpg">
+    <meta property="og:url" content="https://phadaotiengnhat.com/trotucuoicau/">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="551">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Phá Đảo Tiếng Nhật">
+    <meta property="og:locale" content="vi_VN">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://phadaotiengnhat.com/trotucuoicau/">
+    <meta name="apple-mobile-web-app-title" content="DORA NIHONGO">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- Trang /trotucuoicau/ (Trợ từ cuối câu, BẢN NHÁP chạy local): head y hệt nguphap/index.html (Tailwind CDN + tắt hover giả trên cảm ứng + giấu thanh trượt). 1 file HTML thật, các màn bên trong đổi bằng hash - xem TroTuCuoiCauPage.jsx. -->
+    <link rel="icon" type="image/x-icon" href="/icon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="/icon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/icon/favicon-16x16.png">
+    <link rel="icon" type="image/svg+xml" href="/icon/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon/apple-touch-icon.png">
+    <link rel="manifest" href="/icon/site.webmanifest">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Y hệt index.html gốc: tắt hover: giả trên thiết bị chạm, chỉ giữ hover thật (chuột).
+      tailwind.config = {
+        plugins: [
+          function ({ addVariant }) {
+            addVariant('hover', '@media (hover: hover) { &:hover }');
+            addVariant('group-hover', '@media (hover: hover) { :merge(.group):hover & }');
+            addVariant('peer-hover', '@media (hover: hover) { :merge(.peer):hover ~ & }');
+            addVariant('desktop', '@media (min-width: 1024px) and (hover: hover) and (pointer: fine)');
+          },
+        ],
+      };
+    </script>
+    <style>
+      * { -webkit-tap-highlight-color: transparent; }
+
+      /* Dải CHẾ ĐỘ của Từ vựng trên điện thoại (KanjiNav) cuộn ngang được nhưng KHÔNG hiện
+         thanh cuộn - thanh cuộn ngang lộ ra giữa thanh công cụ trông rất lệch. */
+      .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+
+      /* GIẤU THANH TRƯỢT CỦA CẢ TRANG - y hệt kanji/index.html (xem giải thích đầy đủ ở đó).
+         CHỈ ẩn thanh trượt, KHÔNG khoá cuộn. */
+      html, body { scrollbar-width: none; -ms-overflow-style: none; }
+      html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
+    </style>
+    <script>
+      // Y hệt index.html gốc: bỏ focus dính lại sau khi chạm trên thiết bị cảm ứng.
+      if (window.matchMedia('(hover: none)').matches) {
+        document.addEventListener('touchend', () => {
+          const el = document.activeElement;
+          if (!el || el === document.body || typeof el.blur !== 'function') return;
+          const tag = el.tagName;
+          if (tag === 'INPUT' || tag === 'TEXTAREA' || el.isContentEditable) return;
+          el.blur();
+        }, { passive: true });
+      }
+    </script>
+
+    <!-- Pháo hoa mừng học xong (Flashcard/Trắc nghiệm/Tự luận/Luyện viết) - FlashcardModal.jsx
+         v.v. gọi thẳng biến toàn cục `confetti` (không import qua npm), nên trang nào mở được
+         các popup học đó đều PHẢI có script này, y hệt index.html gốc - thiếu là mất pháo hoa
+         (gọi `confetti` lúc đó là undefined, code tự bỏ qua trong im lặng, không báo lỗi gì). -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+    <script type="module" crossorigin src="/assets/trotucuoicau-B5Vfe_kO.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/index-Cd3MbNp7.js">
+    <link rel="modulepreload" crossorigin href="/assets/supabaseClient-BGon_vZT.js">
+    <link rel="modulepreload" crossorigin href="/assets/vpsAuth-BaAM02Pt.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-ckwbz45p.js">
+    <link rel="modulepreload" crossorigin href="/assets/myProfile-CiC6ATH7.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAuthUser-BU0TGj0y.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-CMB-9BbN.js">
+    <link rel="modulepreload" crossorigin href="/assets/arrow-left-DYvc3MFP.js">
+    <link rel="modulepreload" crossorigin href="/assets/useBodyScrollLock-tZJ1Yu3F.js">
+    <link rel="modulepreload" crossorigin href="/assets/user-plus-B9oZiHr5.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-right-BA8rgNVn.js">
+    <link rel="modulepreload" crossorigin href="/assets/lock-C2XDVkkr.js">
+    <link rel="modulepreload" crossorigin href="/assets/KanjiNav-BX3A0AYy.js">
+    <link rel="modulepreload" crossorigin href="/assets/InnerNav-BcD8a9sq.js">
+    <link rel="modulepreload" crossorigin href="/assets/kit-Ct_h4OMt.js">
+    <link rel="modulepreload" crossorigin href="/assets/HinhTuVung-DsjMSA7e.js">
+    <link rel="modulepreload" crossorigin href="/assets/volume-2-C9cKPBY2.js">
+    <link rel="modulepreload" crossorigin href="/assets/arrow-right-xmtwVOe7.js">
+    <link rel="modulepreload" crossorigin href="/assets/WebPlanModal-DbbMXgAW.js">
+    <link rel="modulepreload" crossorigin href="/assets/check-Bpu4Fp6J.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-COuB6srG.js">
+    <link rel="modulepreload" crossorigin href="/assets/star-BA--D42q.js">
+    <link rel="modulepreload" crossorigin href="/assets/ImportantVocabDetail-BUvTBpVS.js">
+    <link rel="modulepreload" crossorigin href="/assets/FadeIn-DWH8fRJk.js">
+    <link rel="modulepreload" crossorigin href="/assets/dongTu-xXRUi-QA.js">
+    <link rel="modulepreload" crossorigin href="/assets/search-X-wmXm9W.js">
+    <link rel="modulepreload" crossorigin href="/assets/OTimTu-Dx5W_fQc.js">
+    <link rel="modulepreload" crossorigin href="/assets/list-ordered-BvIKr2J9.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-B9ZrXAuz.css">
+  </head>
+  <body>
+     <div id="root"></div>
+  </body>
+</html>
