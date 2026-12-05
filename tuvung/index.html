@@ -92,24 +92,7 @@
          các popup học đó đều PHẢI có script này, y hệt index.html gốc - thiếu là mất pháo hoa
          (gọi `confetti` lúc đó là undefined, code tự bỏ qua trong im lặng, không báo lỗi gì). -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
-
-    <script>
-      // Bấm "<" ở trang Tra cứu động từ quay về đây thì đứng ở ĐẦU TRANG, không để trình duyệt tự cuộn lại chỗ cũ (user 28/11).
-      (function () {
-        function veDau() {
-          try {
-            if (!sessionStorage.getItem('phadao_ve_dau_trang')) return;
-            sessionStorage.removeItem('phadao_ve_dau_trang');
-            history.scrollRestoration = 'manual';
-            window.scrollTo(0, 0);
-            setTimeout(function () { history.scrollRestoration = 'auto'; }, 1500);
-          } catch (e) { /* bỏ qua */ }
-        }
-        veDau();
-        window.addEventListener('pageshow', veDau);
-      })();
-    </script>
-    <script type="module" crossorigin src="/assets/tuvung-DpYUcfng.js"></script>
+    <script type="module" crossorigin src="/assets/tuvung-DUrXWo50.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/index-Cd3MbNp7.js">
     <link rel="modulepreload" crossorigin href="/assets/supabaseClient-BGon_vZT.js">
     <link rel="modulepreload" crossorigin href="/assets/lichSuStore-6qyDoSZw.js">
@@ -145,7 +128,7 @@
     <link rel="modulepreload" crossorigin href="/assets/vocabSrsView-DiVfduWe.js">
     <link rel="modulepreload" crossorigin href="/assets/tuvungSrsSync-CzJWdae7.js">
     <link rel="modulepreload" crossorigin href="/assets/nguPhapVps-C9KknrO3.js">
-    <link rel="modulepreload" crossorigin href="/assets/TheGiaoTrinhKhac-Fj8GjoCV.js">
+    <link rel="modulepreload" crossorigin href="/assets/TheGiaoTrinhKhac-C3td1EN9.js">
     <link rel="modulepreload" crossorigin href="/assets/useIsAdmin-DJE1oEPp.js">
     <link rel="modulepreload" crossorigin href="/assets/useIsAff-C1nv-7xe.js">
     <link rel="modulepreload" crossorigin href="/assets/useIsTroGiang-Du-He4hN.js">
@@ -193,15 +176,16 @@
     <link rel="modulepreload" crossorigin href="/assets/LibraryModal-D9yp6EBd.js">
     <link rel="modulepreload" crossorigin href="/assets/loader-circle-DgEIi8_u.js">
     <link rel="modulepreload" crossorigin href="/assets/accessFlags-CiI2zfHz.js">
-    <link rel="modulepreload" crossorigin href="/assets/InnerNav-BcD8a9sq.js">
+    <link rel="modulepreload" crossorigin href="/assets/backToParent-CEmzxcX5.js">
+    <link rel="modulepreload" crossorigin href="/assets/InnerNav-sbewppLH.js">
     <link rel="modulepreload" crossorigin href="/assets/nenDungVideo-D0P1L8Bc.js">
     <link rel="modulepreload" crossorigin href="/assets/HinhDong-v3sJGX16.js">
     <link rel="modulepreload" crossorigin href="/assets/arrow-down-CTa8P-ir.js">
     <link rel="modulepreload" crossorigin href="/assets/DoraJpText-Ds4tC0W0.js">
-    <link rel="modulepreload" crossorigin href="/assets/App-ssi80zlb.js">
+    <link rel="modulepreload" crossorigin href="/assets/App-D0oZDQfP.js">
     <link rel="stylesheet" crossorigin href="/assets/index-B9ZrXAuz.css">
   </head>
   <body>
-     <div id="root"></div>
+     <div id="root"></div>
   </body>
 </html>
