@@ -1,54 +1,266 @@
 <!DOCTYPE html>
 <html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="mobile-web-app-capable" content="yes">
-    <title>Chính Sách Quyền Riêng Tư | Phá Đảo Tiếng Nhật</title>
-    <meta name="robots" content="noindex, follow">
-    <link rel="canonical" href="https://phadaotiengnhat.com/privacy.html" />
-    <style>
-      body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 40px 20px 80px;
-        line-height: 1.7;
-        color: #1a1a2e;
-      }
-      h1 { font-size: 28px; margin-bottom: 4px; }
-      h2 { font-size: 18px; margin-top: 32px; }
-      p, li { color: #333; }
-      .updated { color: #888; font-size: 14px; margin-bottom: 32px; }
-      a { color: #23376D; }
-    </style>
-  </head>
-  <body>
-    <h1>Chính Sách Quyền Riêng Tư</h1>
-    <p class="updated">Áp dụng cho Phá Đảo Tiếng Nhật (phadaotiengnhat.com)</p>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Chính sách bảo mật | Phá Đảo Tiếng Nhật</title>
+<meta name="description" content="Cách Phá Đảo Tiếng Nhật thu thập, sử dụng, lưu giữ và bảo vệ thông tin của bạn.">
+<link rel="canonical" href="https://phadaotiengnhat.com/privacy.html">
+<link rel="icon" type="image/x-icon" href="/icon/favicon.ico">
+<link rel="icon" type="image/png" sizes="96x96" href="/icon/favicon-96x96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#33456b;background:#f0f6ff;line-height:1.75;font-size:16px;-webkit-text-size-adjust:100%}
+a{color:#1e5fd9;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:2px solid #2f7df6;outline-offset:3px;border-radius:8px}
+.khung{max-width:1160px;margin:0 auto;padding:0 24px}
+/* thanh trên: chép đúng KanjiNav.jsx (nền, nút "<", logo, nút TRANG CHỦ) để giống mọi trang khác */
+header{position:sticky;top:0;z-index:40;background:#f0f6ff;border-bottom:1px solid #d3e4fc;font-family:ui-sans-serif,system-ui,sans-serif}
+.thanh{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:1280px;height:64px;margin:0 auto;padding:0 32px}
+.trai{display:flex;align-items:center;gap:8px}
+.lui{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#e3eeff;color:#2f7df6;transition:background-color .15s}
+.lui:hover{background:#d3e4fc}
+.logo img{position:relative;top:-6px;height:28px;width:auto;display:block}
+.ve-nha{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;background:#dceafe;color:#2f7df6;font-size:14px;font-weight:700;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);transition:background-color .15s,transform .15s}
+.ve-nha:hover{background:#bfdbfe}
+.ve-nha:active,.nut:active{transform:scale(.97)}
+/* đầu trang + nút chọn trang (máy tính: cột bên trái; điện thoại: dải nút vuốt ngang) */
+.dau{padding-top:48px}
+h1{margin:0;color:#1a2a54;font-size:38px;line-height:1.25;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.mota{margin:14px 0 0;font-size:17px;line-height:1.65;color:#5b6b85}
+.hai{display:grid;grid-template-columns:196px minmax(0,1fr);gap:28px;align-items:start;margin-top:30px;margin-bottom:128px} /* khoảng cách với chân trang đặt ở đây, không đặt ở main: nếu không cột trái (sticky) trượt xuống chạm chân trang */
+.muc-luc{position:sticky;top:88px;display:flex;flex-direction:column;gap:4px;margin-left:-16px}
+.muc-luc a{display:flex;align-items:center;min-height:42px;padding:8px 16px;border-radius:999px;color:#5b6b85;font-size:15px;line-height:1.35;font-weight:600;transition:background-color .15s,color .15s}
+.muc-luc a:hover{background:#e3eeff;color:#2f7df6}
+.muc-luc a[aria-current]{background:#d3e4fc;color:#1e5fd9;font-weight:700}
+/* thẻ nội dung */
+main{background:#fff;border:1px solid #d3e4fc;border-radius:24px;box-shadow:0 1px 3px rgba(0,0,0,.06);padding:14px 44px 32px}
+section{padding:30px 0;scroll-margin-top:72px}
+section+section{border-top:1px solid #e3ecf8}
+h2{display:flex;align-items:flex-start;gap:12px;margin:0 0 14px;color:#1a2a54;font-size:20px;line-height:32px;font-weight:700}
+h2 span{flex:none;display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#e3eeff;color:#2f7df6;font-size:14px;font-weight:800}
+p{margin:0 0 10px}
+section>:last-child{margin-bottom:0}
+ul,ol{margin:0 0 10px;padding-left:22px}
+li{margin:7px 0;padding-left:4px}
+li::marker{color:#2f7df6}
+main b{color:#1a2a54}
+main p a:not(.nut):hover,main li a:hover,main td a:hover,.chan a:not(.mxh):hover{text-decoration:underline;text-underline-offset:3px}
+main a,main td{overflow-wrap:anywhere}
+.bang{margin:14px 0 16px;border:1px solid #d3e4fc;border-radius:16px;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+/* kẻ đủ ô: khung ngoài ở .bang, đường dọc + ngang ở từng ô; cột đầu nền xanh rất nhạt */
+th,td{text-align:left;vertical-align:middle;padding:13px 18px}
+th+th,td+td{border-left:1px solid #d3e4fc}
+thead th{background:#e3eeff;color:#1a2a54;font-size:14px;font-weight:700;white-space:nowrap}
+tbody td{border-top:1px solid #d3e4fc}
+td:first-child{background:#f5f9ff;color:#1a2a54;font-weight:600}
+.cac-nut{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.nut{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border-radius:999px;background:#e3eeff;color:#2f7df6;font-size:14px;font-weight:700;white-space:nowrap;transition:background-color .15s,transform .15s}
+.nut:hover{background:#d3e4fc}
+.nut.chinh{background:#2f7df6;color:#fff}
+.nut.chinh:hover{background:#1e5fd9}
+.can-cu{margin:0;padding-top:18px;border-top:1px solid #e3ecf8;font-size:13px;line-height:1.65;color:#5b6b85}
+/* chân trang: giống SiteFooter của trang chủ */
+footer{background:#fff;border-top:1px solid #e3ecf8;color:#5b6b85;font-size:14px;line-height:1.65}
+.chan{display:grid;grid-template-columns:1.5fr 1.6fr .8fr;gap:36px;max-width:1152px;padding-top:40px;padding-bottom:36px}
+.chan img{height:44px;width:auto;display:block;margin-bottom:8px}
+.chan p{display:flex;gap:8px;margin:0 0 6px}
+.chan p svg{flex:none;margin-top:3px}
+.chan p b{color:#4a5875;font-weight:800}
+.chan p a{color:inherit}
+.chan h3{margin:0 0 12px;color:#233876;font-size:16px;line-height:1.5}
+.chan ul{list-style:none;margin:0;padding:0}
+.chan li{margin:0 0 9px;padding:0;line-height:1.4}
+.chan li a{color:#33456b}
+.chan>div+div{padding-top:18px} /* tiêu đề cột ngang hàng chữ DORA của logo */
+.link2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:22px}
+.cac-mxh{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.mxh{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 5px;border:1px solid #e3ecf8;border-radius:999px;background:#fff;color:#233876;font-size:12px;line-height:18px;font-weight:700}
+.mxh:hover{background:#f0f6ff}
+.mxh i{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;color:#fff}
+.chan .moit{display:inline-block;margin-top:8px}
+.chan .moit img{width:160px;height:auto;margin:0}
+.ban{padding-bottom:40px;font-size:14px;font-weight:700;text-align:center}
+@media (max-width:860px){
+.khung{padding-left:16px;padding-right:16px}
+.thanh{padding:0 16px}
+.dau{padding-top:32px;text-align:center}
+.hai{display:block;margin-top:0;margin-bottom:64px}
+h1{font-size:27px}
+.mota{margin-top:10px;font-size:15px}
+/* điện thoại: dải nút 1 hàng, vuốt ngang, tự cuộn tới trang đang xem */
+.muc-luc{position:static;flex-direction:row;gap:8px;margin:22px -16px 18px;padding:2px 16px;overflow-x:auto;scrollbar-width:none}
+.muc-luc::-webkit-scrollbar{display:none}
+.muc-luc a{flex:none;min-height:40px;padding:0 16px;border:1px solid #d3e4fc;background:#fff;font-size:14px;white-space:nowrap}
+.muc-luc a[aria-current]{background:#2f7df6;border-color:#2f7df6;color:#fff}
+main{border-radius:20px;padding:4px 18px 22px}
+section{padding:24px 0}
+h2{font-size:18px;line-height:28px;gap:10px}
+h2 span{width:28px;height:28px;font-size:13px}
+.chan{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:32px}
+.chan>div+div{padding-top:0}
+.chan h3{margin-bottom:6px}
+.chan li{margin:0}
+.chan li a{display:block;padding:8px 0}
+.link2{column-gap:24px}
+.cac-mxh{flex-flow:row wrap;margin-top:6px}
+}
+@media (max-width:640px){
+/* bảng trên điện thoại: mỗi dòng thành một khối, tên cột nằm trên nội dung, không phải kéo ngang */
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table,tbody,tr,td{display:block}
+tbody tr+tr{border-top:1px solid #d3e4fc}
+tbody td{border:0;padding:0 16px}
+tbody td:first-child{padding:10px 16px;border-bottom:1px solid #d3e4fc}
+td+td{margin-top:8px}
+td:last-child{padding-bottom:12px}
+td+td::before{content:attr(data-cot);display:block;font-size:13px;line-height:1.5;color:#5b6b85}
+.cac-nut .nut{flex:1 1 auto}
+}
+</style>
+</head>
+<body>
+<header><div class="thanh">
+<div class="trai"><a class="lui" href="/" data-lui aria-label="Trở về"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a>
+<a class="logo" href="/" data-lui aria-label="Trở về"><img src="/logo-dora.webp" alt="DORA"></a></div>
+<a class="ve-nha" href="/">TRANG CHỦ</a>
+</div></header>
+<div class="khung">
+<div class="dau">
+<h1>Chính sách bảo mật</h1>
+<p class="mota">Cách Phá Đảo Tiếng Nhật thu thập, sử dụng, lưu giữ và bảo vệ thông tin của bạn.</p>
+</div>
+<div class="hai">
+<nav class="muc-luc" aria-label="Các chính sách"><a href="/privacy.html" aria-current="page">Bảo mật</a><a href="/chinhsach/quyennghiavu/">Quyền và nghĩa vụ</a><a href="/chinhsach/khieunai/">Khiếu nại</a><a href="/chinhsach/gia/">Giá</a><a href="/chinhsach/thanhtoan/">Thanh toán</a><a href="/chinhsach/dieukien/">Điều kiện dịch vụ</a><a href="/chinhsach/dichvu/">Dịch vụ, hoàn tiền</a><a href="/chinhsach/hotro/">Hỗ trợ</a><a href="/chinhsach/dieukhoan/">Điều khoản</a></nav>
+<main>
+<section id="muc-1">
+<h2><span>1</span>Thông tin được thu thập và mục đích</h2>
+<p>DORA chỉ thu thập thông tin cần cho việc học và hỗ trợ bạn. Web không hỏi và không lưu số thẻ ngân hàng, mật khẩu ngân hàng hay mã OTP.</p>
 
-    <h2>1. Thông tin chúng tôi thu thập</h2>
-    <p>Khi bạn đăng nhập bằng email/mật khẩu hoặc bằng tài khoản Google, chúng tôi chỉ thu thập:</p>
-    <ul>
-      <li>Địa chỉ email (dùng để định danh tài khoản của bạn)</li>
-      <li>Tên hiển thị và ảnh đại diện công khai (nếu đăng nhập bằng Google)</li>
-    </ul>
-    <p>Chúng tôi không thu thập mật khẩu tài khoản Google của bạn - việc đăng nhập được xử lý hoàn toàn bởi Google và Supabase (đơn vị cung cấp hạ tầng xác thực).</p>
 
-    <h2>2. Mục đích sử dụng</h2>
-    <p>Thông tin trên chỉ được dùng để nhận diện tài khoản của bạn trên hệ thống, lưu lại tiến độ học tập, và không được dùng cho mục đích quảng cáo hay bán cho bên thứ ba.</p>
+<div class="bang"><table><thead><tr><th scope="col">Thông tin</th><th scope="col">Có khi nào</th><th scope="col">Dùng để làm gì</th></tr></thead><tbody><tr><td data-cot="Thông tin">Email, tên hiển thị, ảnh đại diện</td><td data-cot="Có khi nào">Khi bạn đăng nhập bằng Google hoặc được cấp tài khoản</td><td data-cot="Dùng để làm gì">Nhận ra tài khoản, hiện tên của bạn trên web và trên bảng xếp hạng nếu bạn tham gia</td></tr><tr><td data-cot="Thông tin">Gói đang dùng, ngày hết hạn, lịch sử đăng ký</td><td data-cot="Có khi nào">Khi bạn mua gói</td><td data-cot="Dùng để làm gì">Mở đúng tính năng, xử lý gia hạn, hoàn tiền và khiếu nại</td></tr><tr><td data-cot="Thông tin">Ảnh chuyển khoản, nội dung tin nhắn</td><td data-cot="Có khi nào">Khi bạn gửi cho DORA qua Zalo, Facebook hoặc email</td><td data-cot="Dùng để làm gì">Đối chiếu thanh toán, kích hoạt gói, trả lời câu hỏi</td></tr><tr><td data-cot="Thông tin">Tiến độ học, bài làm, điểm số, sổ tay</td><td data-cot="Có khi nào">Khi bạn học và làm bài lúc đã đăng nhập</td><td data-cot="Dùng để làm gì">Lưu tiến độ, nhắc ôn tập, đồng bộ giữa các thiết bị</td></tr><tr><td data-cot="Thông tin">Họ tên, số điện thoại</td><td data-cot="Có khi nào">Chỉ khi bạn đăng ký thi thử</td><td data-cot="Dùng để làm gì">Lập danh sách dự thi, liên hệ và trả kết quả</td></tr><tr><td data-cot="Thông tin">Mã thiết bị do web tự tạo, số liệu truy cập</td><td data-cot="Có khi nào">Khi bạn mở web</td><td data-cot="Dùng để làm gì">Giữ cài đặt, chống nộp bài trùng, xem trang nào được dùng nhiều (Google Analytics)</td></tr></tbody></table></div>
 
-    <h2>3. Chia sẻ thông tin</h2>
-    <p>Chúng tôi không bán, cho thuê hay chia sẻ thông tin cá nhân của bạn với bất kỳ bên thứ ba nào ngoài các nhà cung cấp hạ tầng kỹ thuật cần thiết để vận hành dịch vụ (Google, Supabase).</p>
 
-    <h2>4. Lưu trữ và bảo mật</h2>
-    <p>Dữ liệu tài khoản được lưu trữ trên hạ tầng của Supabase với các biện pháp bảo mật tiêu chuẩn ngành.</p>
+</section>
+<section id="muc-2">
+<h2><span>2</span>Phạm vi sử dụng</h2>
 
-    <h2>5. Quyền của bạn</h2>
-    <p>Bạn có thể yêu cầu xoá tài khoản và toàn bộ dữ liệu liên quan bất kỳ lúc nào bằng cách liên hệ email bên dưới.</p>
+<ul><li>Thông tin chỉ được dùng trong phạm vi các mục đích nêu ở bảng trên. Nếu cần dùng vào việc khác, DORA sẽ hỏi ý kiến bạn trước.</li><li>DORA không bán, không cho thuê và không trao đổi thông tin cá nhân của bạn với bên khác để quảng cáo.</li><li>Bạn học khi chưa đăng nhập thì tiến độ chỉ nằm trong trình duyệt của bạn, DORA không nhận được.</li></ul>
 
-    <h2>6. Liên hệ</h2>
-    <p>Mọi thắc mắc về quyền riêng tư, vui lòng liên hệ: <a href="mailto:vuthedat333@gmail.com">vuthedat333@gmail.com</a></p>
-  </body>
+
+
+
+</section>
+<section id="muc-3">
+<h2><span>3</span>Thời gian lưu trữ</h2>
+
+<ul><li>Thông tin tài khoản và tiến độ học: lưu trong suốt thời gian bạn còn tài khoản. Khi gói hết hạn, dữ liệu học vẫn được giữ để bạn dùng tiếp nếu gia hạn.</li><li>Thông tin về giao dịch mua gói: lưu ít nhất 03 năm kể từ ngày mua theo Luật Thương mại điện tử, hoặc lâu hơn nếu pháp luật về kế toán, thuế yêu cầu.</li><li>Thông tin đăng ký thi thử: lưu đến khi không còn cần cho việc tổ chức thi và trả kết quả, hoặc đến khi bạn yêu cầu xóa.</li><li>Bạn yêu cầu xóa tài khoản thì dữ liệu được xóa theo thời hạn nêu ở mục "Quyền của bạn", trừ phần pháp luật bắt buộc phải giữ. Các bản sao lưu được thay mới theo chu kỳ.</li></ul>
+
+
+
+
+</section>
+<section id="muc-4">
+<h2><span>4</span>Ai có thể tiếp cận thông tin</h2>
+
+<ul><li>Nhân viên DORA phụ trách kích hoạt gói, hỗ trợ người học và vận hành kỹ thuật, chỉ trong phạm vi công việc.</li><li>Bên cung cấp hạ tầng để web chạy được: Google (đăng nhập, thống kê truy cập), Supabase (xác thực và cơ sở dữ liệu), GitHub và nhà cung cấp máy chủ (lưu trữ web, sao lưu). Một số máy chủ của các bên này có thể đặt ngoài Việt Nam.</li><li>Cơ quan nhà nước có thẩm quyền, khi có yêu cầu đúng quy định của pháp luật.</li></ul>
+
+
+
+
+</section>
+<section id="muc-5">
+<h2><span>5</span>Biện pháp bảo mật</h2>
+
+<ul><li>Mọi trang đều chạy qua kết nối mã hóa HTTPS.</li><li>Đăng nhập bằng Google do Google xác thực, DORA không nhận được mật khẩu Google của bạn.</li><li>Dữ liệu được phân quyền: mỗi tài khoản chỉ đọc được dữ liệu của mình; chỉ người có trách nhiệm mới vào được trang quản trị và thao tác được ghi nhật ký.</li><li>Dữ liệu được sao lưu thường xuyên để phòng sự cố.</li><li>Nếu xảy ra sự cố làm lộ thông tin, DORA sẽ ngăn chặn, thông báo cho cơ quan có thẩm quyền và người bị ảnh hưởng theo quy định.</li></ul>
+
+
+
+
+</section>
+<section id="muc-6">
+<h2><span>6</span>Quyền của bạn và cách thực hiện</h2>
+<p>Bạn có quyền được biết, đồng ý hoặc rút lại đồng ý, xem, chỉnh sửa, yêu cầu cung cấp, xóa, hạn chế hoặc phản đối việc xử lý dữ liệu của mình; có quyền khiếu nại, tố cáo, khởi kiện và yêu cầu bồi thường theo pháp luật.</p>
+<p>Trên web, bạn xem được email, tên, hạn sử dụng trong mục Tài khoản, và tự xóa được nội dung trong sổ tay của mình. Các yêu cầu khác làm theo 3 bước:</p>
+
+<ol><li>Gửi yêu cầu qua <a href="https://zalo.me/0332660529">Zalo</a>, <a href="https://m.me/874210086055767">Facebook Messenger</a>, email <a href="mailto:dora.nihongo.edu@gmail.com">dora.nihongo.edu@gmail.com</a>, ghi rõ email tài khoản và việc bạn muốn làm (xem, sửa, xóa, hạn chế...).</li><li>DORA phản hồi trong 02 ngày làm việc và xác nhận bạn đúng là chủ tài khoản. DORA không hỏi mật khẩu của bạn.</li><li>DORA thực hiện theo thời hạn trong bảng dưới và báo lại kết quả cho bạn.</li></ol>
+<div class="bang"><table><thead><tr><th scope="col">Yêu cầu</th><th scope="col">Thời hạn thực hiện</th></tr></thead><tbody><tr><td data-cot="Yêu cầu">Xem, chỉnh sửa, cung cấp dữ liệu</td><td data-cot="Thời hạn thực hiện">Trong 10 ngày (15 ngày nếu cần bên cung cấp hạ tầng cùng xử lý)</td></tr><tr><td data-cot="Yêu cầu">Rút lại đồng ý, hạn chế hoặc phản đối xử lý</td><td data-cot="Thời hạn thực hiện">Trong 15 ngày (20 ngày nếu cần bên cung cấp hạ tầng cùng xử lý)</td></tr><tr><td data-cot="Yêu cầu">Xóa dữ liệu</td><td data-cot="Thời hạn thực hiện">Trong 20 ngày (30 ngày nếu cần bên cung cấp hạ tầng cùng xử lý)</td></tr></tbody></table></div>
+<p>Trường hợp phức tạp cần thêm thời gian, DORA sẽ báo lý do và chỉ gia hạn một lần theo đúng mức pháp luật cho phép. Khi bạn xóa dữ liệu tài khoản, gói đang dùng sẽ dừng vì web không còn nhận ra bạn.</p>
+
+</section>
+<section id="muc-7">
+<h2><span>7</span>Khiếu nại về bảo mật thông tin</h2>
+<p>Nếu thấy thông tin của mình bị dùng sai mục đích hoặc bị lộ, hãy báo ngay qua <a href="https://zalo.me/0332660529">Zalo</a>, <a href="https://m.me/874210086055767">Facebook Messenger</a>, email <a href="mailto:dora.nihongo.edu@gmail.com">dora.nihongo.edu@gmail.com</a> hoặc gọi 0332 660 529. DORA phản hồi trong 24 giờ làm việc, kiểm tra và báo kết quả theo <a href="/chinhsach/khieunai/">quy trình giải quyết khiếu nại</a>. Bạn cũng có thể gửi khiếu nại tới cơ quan nhà nước có thẩm quyền.</p>
+
+
+
+
+
+</section>
+<section id="muc-8">
+<h2><span>8</span>Người dùng dưới 16 tuổi</h2>
+<p>Trẻ em dưới 16 tuổi cần có sự đồng ý của cha, mẹ hoặc người giám hộ khi tạo tài khoản và mua gói. Cha, mẹ hoặc người giám hộ thay mặt trẻ thực hiện các quyền nêu trên.</p>
+
+
+
+
+
+</section>
+<section id="chu-quan">
+<h2><span>9</span>Đơn vị thu thập và quản lý thông tin</h2>
+
+<ul><li><b>Tên:</b> CÔNG TY TNHH CÔNG NGHỆ GIÁO DỤC DORA</li><li><b>Website:</b> Phá Đảo Tiếng Nhật (phadaotiengnhat.com)</li><li><b>Địa chỉ trụ sở chính:</b> Số 6, Phố Dịch Vọng, Phường Cầu Giấy, Thành phố Hà Nội, Việt Nam</li><li><b>Người đại diện theo pháp luật:</b> Nguyễn Thị Phương Nhi (Giám đốc)</li><li><b>Đăng ký doanh nghiệp:</b> Giấy chứng nhận đăng ký doanh nghiệp số 0111552038, cấp ngày 29/06/2026, nơi cấp: Phòng Đăng ký kinh doanh và Tài chính doanh nghiệp, Sở Tài chính Thành phố Hà Nội</li><li><b>Mã số thuế:</b> 0111552038</li><li><b>Điện thoại:</b> 0332 660 529</li><li><b>Email:</b> <a href="mailto:dora.nihongo.edu@gmail.com">dora.nihongo.edu@gmail.com</a></li></ul>
+
+
+
+
+</section>
+<p class="can-cu">Cập nhật lần cuối: 12/12/2026.<br>Căn cứ pháp lý: Điều 5 Nghị định 248/2026/NĐ-CP, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP.</p>
+</main>
+</div>
+</div>
+<footer>
+<div class="khung chan">
+<div>
+<img src="/logo-dora.webp" alt="DORA">
+<p><b>CÔNG TY TNHH CÔNG NGHỆ GIÁO DỤC DORA</b></p>
+<p>Mã số thuế: 0111552038</p>
+<p>Giấy chứng nhận ĐKKD số 0111552038 do Sở Tài chính TP. Hà Nội cấp ngày 29/06/2026</p>
+<p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Số 6, Phố Dịch Vọng, Cầu Giấy, Hà Nội</p>
+<p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><b>0332 660 529</b></p>
+<p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><a href="mailto:dora.nihongo.edu@gmail.com">dora.nihongo.edu@gmail.com</a></p>
+
+</div>
+<div>
+<h3>Chính sách và điều khoản</h3>
+<ul class="link2"><li><a href="/privacy.html">Chính sách bảo mật</a></li><li><a href="/chinhsach/quyennghiavu/">Quyền và nghĩa vụ các bên</a></li><li><a href="/chinhsach/khieunai/">Giải quyết khiếu nại</a></li><li><a href="/chinhsach/gia/">Chính sách về giá</a></li><li><a href="/chinhsach/thanhtoan/">Chính sách về thanh toán</a></li><li><a href="/chinhsach/dieukien/">Điều kiện cung cấp dịch vụ</a></li><li><a href="/chinhsach/dichvu/">Cung cấp dịch vụ, hoàn tiền</a></li><li><a href="/chinhsach/hotro/">Hỗ trợ trực tuyến</a></li><li><a href="/chinhsach/dieukhoan/">Điều khoản sử dụng</a></li></ul>
+</div>
+<div>
+<h3>Liên hệ &amp; hỗ trợ</h3>
+<div class="cac-mxh">
+<a class="mxh" href="https://www.facebook.com/HocvienDora" target="_blank" rel="noopener noreferrer"><i style="background:#1877f2"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></i>Facebook</a>
+<a class="mxh" href="https://zalo.me/0332660529" target="_blank" rel="noopener noreferrer"><i style="background:#0068ff"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><text x="12" y="15.4" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Arial, sans-serif">Zalo</text></svg></i>Zalo</a>
+<a class="mxh" href="https://www.tiktok.com/@dora.nihongo.edu" target="_blank" rel="noopener noreferrer"><i style="background:#111827"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.2v13.1a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.1 6.1 0 1 0 5.2 6V8.6a7.3 7.3 0 0 0 4.2 1.3V6.7a4.2 4.2 0 0 1-4.2-4.7z"/></svg></i>TikTok</a>
+</div>
+</div>
+</div>
+<div class="khung ban">© 2026 Phá Đảo Tiếng Nhật</div>
+</footer>
+<script>
+(function(){function co(){try{sessionStorage.setItem('phadao_skip_zalo_popup','1')}catch(e){}}
+document.querySelector('.ve-nha').addEventListener('click',co);
+document.querySelectorAll('[data-lui]').forEach(function(a){a.addEventListener('click',function(e){var cung=false;if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+try{cung=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(x){}
+if(cung&&history.length>1){e.preventDefault();history.back()}else co()})});
+var n=document.querySelector('.muc-luc'),o=n.querySelector('[aria-current]');n.scrollLeft=o.offsetLeft-n.offsetLeft-(n.clientWidth-o.offsetWidth)/2})();
+</script>
+
+</body>
 </html>

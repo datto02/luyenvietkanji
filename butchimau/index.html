@@ -166,13 +166,13 @@
       /* thanh trượt của danh sách trong popup sao kê: màu XÁM, mảnh, bo tròn, KHÔNG có mũi tên lên/xuống.
          Chrome/Edge/Safari dùng ::-webkit-scrollbar (đừng đặt scrollbar-width/scrollbar-color ở đây vì Chrome mới sẽ BỎ QUA các luật ::-webkit-scrollbar nếu thấy chúng);
          Firefox (không có ::-webkit-scrollbar) dùng scrollbar-width/scrollbar-color trong @supports bên dưới - Firefox vốn không vẽ mũi tên. */
-      .bcm-scroll::-webkit-scrollbar { width: 8px; }
+      .bcm-scroll::-webkit-scrollbar { width: 5px; }
       .bcm-scroll::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
       /* chừa 24px đáy + 6px đầu: thanh KHÔNG chạm vào góc bo tròn của khung popup */
       .bcm-scroll::-webkit-scrollbar-track { background: transparent; margin: 6px 0 24px; }
-      .bcm-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 999px; }
-      .bcm-scroll::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
-      @supports not selector(::-webkit-scrollbar) { .bcm-scroll { scrollbar-width: thin; scrollbar-color: #CBD5E1 transparent; } }
+      .bcm-scroll::-webkit-scrollbar-thumb { background: rgba(47,98,170,.13); border-radius: 999px; }
+      .bcm-scroll::-webkit-scrollbar-thumb:hover { background: rgba(47,98,170,.28); }
+      @supports not selector(::-webkit-scrollbar) { .bcm-scroll { scrollbar-width: thin; scrollbar-color: rgba(47,98,170,.13) transparent; } }
 
       /* nút doodle: rê chuột -> màu TƯƠI hơn (đậm sắc + sáng hơn chút); nút trắng thì chuyển sang xanh trời nhạt. KHÔNG dịch chuyển (tránh nháy ở mép). */
       .bcm-btn { transition: filter .15s ease, background-color .15s ease; }
@@ -226,7 +226,7 @@
 
     <!-- Pháo hoa khi nhập đúng mã giảm giá (couponBox.js gọi biến toàn cục `confetti`, giống /dangky/). Thiếu script thì tự bỏ qua trong im lặng. -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
-    <script type="module" crossorigin src="/assets/butchimau-C6geW9_m.js"></script>
+    <script type="module" crossorigin src="/assets/butchimau-Bz4axZ8W.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/index-Cd3MbNp7.js">
     <link rel="modulepreload" crossorigin href="/assets/chevron-left-DqibnL5e.js">
     <link rel="modulepreload" crossorigin href="/assets/users-B-aGnTJD.js">
@@ -250,6 +250,7 @@
     <link rel="modulepreload" crossorigin href="/assets/useWebPlanPrices-D3Bz82fN.js">
     <link rel="modulepreload" crossorigin href="/assets/promoFlags-D46lSJj4.js">
     <link rel="modulepreload" crossorigin href="/assets/maKolApp-Cnn_yqrC.js">
+    <link rel="modulepreload" crossorigin href="/assets/businessInfo-C5x-ZxaV.js">
     <link rel="modulepreload" crossorigin href="/assets/arrow-down-pfrTc6gq.js">
     <link rel="modulepreload" crossorigin href="/assets/file-text-C70DvuG6.js">
     <link rel="modulepreload" crossorigin href="/assets/volume-2-BEr9IBcs.js">
@@ -259,10 +260,10 @@
     <link rel="modulepreload" crossorigin href="/assets/arrow-right-0gBo2_6K.js">
     <link rel="modulepreload" crossorigin href="/assets/check-BnaCLhEi.js">
     <link rel="modulepreload" crossorigin href="/assets/phone-DRL54-pV.js">
-    <link rel="modulepreload" crossorigin href="/assets/ButChiMauPage-BkODGQwW.js">
+    <link rel="modulepreload" crossorigin href="/assets/ButChiMauPage-C7peFPkA.js">
     <link rel="stylesheet" crossorigin href="/assets/index-B9ZrXAuz.css">
   </head>
   <body>
-     <div id="root"></div>
+     <div id="root"></div>
   </body>
 </html>
