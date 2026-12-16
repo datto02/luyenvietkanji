@@ -1,1 +1,0 @@
-import{r as t,j as r}from"./index-D1GKfkQf.js";function o({children:e}){const[n,s]=t.useState(!1);return t.useEffect(()=>{const a=requestAnimationFrame(()=>s(!0));return()=>cancelAnimationFrame(a)},[]),r.jsx("div",{style:{position:"relative",zIndex:600,opacity:n?1:0,transition:"opacity 250ms ease"},children:e})}export{o as F};
