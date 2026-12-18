@@ -1,0 +1,1 @@
+let o=0,a=0;const t=4e3,n=()=>{o===0&&(a=Date.now()),o+=1},e=()=>{o=Math.max(0,o-1)},c=()=>o>0&&Date.now()-a>=t,s=()=>{if(!(typeof window>"u"))try{window.dispatchEvent(new Event("phadao-da-hoc"))}catch{}};export{s as b,c as d,e as r,n as v};
